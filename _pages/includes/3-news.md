@@ -1,6 +1,8 @@
 # 🔥 News
 
-_2026_5_1_: 🎉🎉 One Paper on <u>Safety Alignment</u> is accepted by ICML'26. 
+_2026_8_11_: 🎉🎉 One Paper on <u>Data Valuation</u> is accepted by CIKM 2026. 
+
+_2026_5_1_: 🎉🎉 One Paper on <u>Safety Alignment</u> is accepted by ICML 2026. 
 
 _2026_4_4_: 🎉🎉 One Paper on <u>Recommender Poisoning</u> is accepted by TKDE. 
 
