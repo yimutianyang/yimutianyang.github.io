@@ -10,6 +10,10 @@ My full paper list can also be found at [Google Scholar](https://scholar.google.
 - ``ArXiv 2026`` **Yonghui Yang**, Junwei Li, Jilong Liu, Yicheng He, Fengbin Zhu, Weibiao Huang, Le Wu, Richang Hong, Tat-Seng Chua. Controllable Value Alignment in Large Language Models through Neuron-Level Editing. [\[Paper\]](https://arxiv.org/abs/2602.07356)
 - ``ArXiv 2025`` **Yonghui Yang**, Le Wu, Zhuangzhuang He, Zhengwei Wu, Richang Hong, Meng Wang. Less is More: Information Bottleneck Denoised Multimedia Recommendation. [\[Paper\]](https://arxiv.org/abs/2501.12175)
 
+
+### Data Valuation for AI 
+- ``CIKM 2026``, Danyang Yue, Yonghui Yang, Le Wu, Xiaofeng Ding. CoShapley: Context-Structure Coupled Data Valuation for Data Markets.
+
   
 ### LLM Safety and LLM4Rec
 - ``ICML 2026`` **Yonghui Yang†**, Wenjian Tao†, Jilong Liu†, Xingyu Zhu, Junfeng Fang, Weibiao Huang, Le Wu, Richang Hong, Tat-Seng Chua. Revisiting Robustness for LLM Safety Alignment via Selective Geometry Control. [\[Paper\]](https://arxiv.org/abs/2602.07340) [\[Code\]](https://github.com/liujilong0116/ShaPO)
