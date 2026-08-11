@@ -12,7 +12,7 @@ My full paper list can also be found at [Google Scholar](https://scholar.google.
 
 
 ### Data Valuation for AI 
-- ``CIKM 2026``, Danyang Yue, Yonghui Yang, Le Wu, Xiaofeng Ding. CoShapley: Context-Structure Coupled Data Valuation for Data Markets.
+- ``CIKM 2026`` Danyang Yue, Yonghui Yang, Le Wu, Xiaofeng Ding. CoShapley: Context-Structure Coupled Data Valuation for Data Markets.
 
   
 ### LLM Safety and LLM4Rec
