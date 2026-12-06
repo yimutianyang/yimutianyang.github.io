@@ -12,8 +12,9 @@ My full paper list can also be found at [Google Scholar](https://scholar.google.
 - ``ArXiv 2025`` **Yonghui Yang**, Le Wu, Zhuangzhuang He, Zhengwei Wu, Richang Hong, Meng Wang. Less is More: Information Bottleneck Denoised Multimedia Recommendation. [\[Paper\]](https://arxiv.org/abs/2501.12175)
 
 
-### Data Valuation for AI 
+### Data Valuation for Machine Learning
 - ``CIKM 2026`` Danyang Yue, Yonghui Yang, Le Wu, Xiaofeng Ding. CoShapley: Context-Structure Coupled Data Valuation for Data Markets.
+- ``AAAI 2027`` Danyang Yue, Yonghui Yang, Min Hou, Le Wu, Xiaofeng Ding. Mind the Estimation Bias: Distribution-Aware Shapley Valuation for Data Pruning in Recommendation.
 
   
 ### LLM Post-training and Safety
