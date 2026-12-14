@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yonghui Yang (杨永晖)"
-description              : "Clam down and Move"
+description              : "Calm down and Move"
 repository               : "yimutianyang/yimutianyang.github.io"
 google_scholar_stats_use_cdn : false
 
@@ -23,12 +23,12 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yonghui Yang"
   avatar           : "images/android-chrome-512x512.png"
-  bio              : "Hefei University of Technology (HFUT)"
-  location         : "Hefei Anhui"
-  employer         : "Hefei University of Technology"
+  bio              : "Research Fellow @ NUS (NExT++)"
+  location         : "Singapore"
+  employer         : "National University of Singapore"
   pubmed           : 
   googlescholar    : "https://scholar.google.co.jp/citations?user=B8LCMuIAAAAJ"
-  email            : "yyh.hfut@gmail.com"
+  email            : "yh_yang@nus.edu.sg"
   researchgate     : 
   uri              : 
   bitbucket        :
