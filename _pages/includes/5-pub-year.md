@@ -13,7 +13,7 @@ My full paper list can also be found at [Google Scholar](https://scholar.google.
 
 
 ### Data Valuation for Machine Learning
-- ``AAAI 2027`` Danyang Yue, **Yonghui Yang**, Min Hou, Le Wu, Xiaofeng Ding. Mind the Estimation Bias: Distribution-Aware Shapley Valuation for Data Pruning in Recommendation.
+- ``AAAI 2027`` Danyang Yue, Xiaofeng Ding*, Min Hou, Le Wu, **Yonghui Yang***. Mind the Estimation Bias: Distribution-Aware Shapley Valuation for Data Pruning in Recommendation.
 - ``CIKM 2026`` Danyang Yue, **Yonghui Yang**, Le Wu, Xiaofeng Ding. CoShapley: Context-Structure Coupled Data Valuation for Data Markets. [\[Paper\]](https://dl.acm.org/doi/10.1145/3799682.3841096)
 
 
